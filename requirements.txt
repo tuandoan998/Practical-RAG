@@ -1,0 +1,12 @@
+chromadb
+docling
+fastapi
+httpx
+openai
+pydantic
+pydantic-settings
+pytest
+pytest-asyncio
+python-multipart
+streamlit
+uvicorn
